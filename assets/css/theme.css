@@ -1,0 +1,33 @@
+:root {
+  --color-bg: #FFFFFF;
+  --color-text: #0A0A0A;
+  --color-gray: #F4F4F4;
+  --color-accent: #F7EEDB;
+  --color-gold: #D4A84E;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero-premium {
+  background: linear-gradient(to bottom right, #fdf9f3, #f7f1e7);
+  background-size: cover;
+  position: relative;
+}
+
+.hero-premium::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../img/textura-grain.png");
+  opacity: 0.12;
+  pointer-events: none;
+}

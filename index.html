@@ -1,0 +1,182 @@
+  <!DOCTYPE html>
+  <html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Licorería Amable</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/layout.css">
+    <link rel="stylesheet" href="/assets/css/theme.css">
+    <link rel="stylesheet" href="/styles/hero.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  </head>
+
+  <body>
+
+    <!--NAVBAR -->
+    <header class="navbar">
+      <h1 class="logo">Licorería Amable</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#">Ofertas</a></li>
+          <li><a href="#">Contacto</a></li>
+          <li><a href="#">Carrito</a></li>
+          <li><a href="#">Registrarse</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!--HERO SECTION (50/50) -->
+  <!-- HERO: Premium beige — Texto IZQ / Imagen DER -->
+  <section class="hero hero-premium" aria-labelledby="hero-title">
+    <div class="hero-inner container">
+
+      <div class="hero-left">
+        <h1 id="hero-title" class="hero-title">Licorería Amable</h1>
+        <p class="hero-sub">
+          Selección exclusiva de whiskies, champagnes y tequilas. Calidad premium, servicio confiable y entregas rápidas.
+        </p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#catalogo">Explorar ahora</a>
+          <a class="btn btn-outline" href="#ofertas">Ver ofertas</a>
+        </div>
+
+
+      </div>
+
+      <div class="hero-right" role="img" aria-label="Macallan, Dom Pérignon y Clase Azul sobre fondo beige">
+        <!-- RUTA: assets/img/hero-banner.jpg  (reemplaza por la tuya) -->
+        <img
+          src="assets/img/hero.png"
+          alt="Macallan, Dom Pérignon y Clase Azul sobre fondo beige"
+          class="hero-image"
+          loading="lazy"
+          width="1600"
+          height="800"
+        >
+      </div>
+
+    </div>
+  </section>
+
+    <!--SECCIÓN DEL CATÁLOGO -->
+  <section id="catalogo" class="catalogo">
+    <aside class="filtros">
+      <h3>Filtrar por</h3>
+
+      <label>Categoría</label>
+      <select>
+        <option value="">Todas</option>
+        <option value="whisky">Whisky</option>
+        <option value="vodka">Vodka</option>
+        <option value="tequila">Tequila</option>
+        <option value="ron">Ron</option>
+      </select>
+
+      <label>Marca</label>
+      <select>
+        <option value="">Todas</option>
+        <option value="johnnie">Johnnie Walker</option>
+        <option value="absolut">Absolut</option>
+        <option value="bacardi">Bacardi</option>
+      </select>
+
+      <label>Rango de Precio</label>
+      <input type="range" min="20" max="300" value="150">
+      
+      <button class="btn-clear">Limpiar filtros</button>
+    </aside>
+
+    <div id="lista-productos" class="productos">
+      <div class="card-producto">
+        <img src="/assets/img/Whisky Premium.jpg" alt="Whisky Premium">
+        <h4>Whisky Premium</h4>
+        <div class="rating">★★★★☆</div>
+        <p class="precio">S/ 120.00 <span class="descuento">-15%</span></p>
+        <button class="btn-primary">Agregar al carrito</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="/assets/img/Vodka Absolut.jpg" alt="Vodka Absolut">
+        <h4>Vodka Absolut</h4>
+        <div class="rating">★★★★★</div>
+        <p class="precio">S/ 78.00 <span class="descuento">-10%</span></p>
+        <button class="btn-primary">Agregar al carrito</button>
+      </div>
+
+      <div class="card-producto">
+        <img src="/assets/img/Tequila Plata.jpg" alt="Tequila Plata">
+        <h4>Tequila Plata</h4>
+        <div class="rating">★★★☆☆</div>
+        <p class="precio">S/ 95.00 <span class="descuento">-5%</span></p>
+        <button class="btn-primary">Agregar al carrito</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- OFERTAS RELÁMPAGO -->
+  <section id="ofertas" class="ofertas">
+    <div class="ofertas-inner">
+
+      <div class="texto">
+        <h2>Ofertas Relámpago</h2>
+        <p class="desc">Descuentos especiales por tiempo limitado. Aprovecha antes que acaben.</p>
+
+        <div class="contador" id="contador">00:00:00</div>
+
+        <button class="btn-primary">Ver Ofertas</button>
+      </div>
+
+      <div class="img">
+        <img src="/assets/img/oferta.png" alt="Ofertas de licores">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- POR QUÉ ELEGIRNOS -->
+  <section class="why">
+    <h2>¿Por qué elegirnos?</h2>
+    <p class="subtext">Una experiencia pensada para quienes quieren calidad sin complicaciones.</p>
+
+    <div class="why-grid">
+
+      <div class="why-item">
+        <div class="icon">✔</div>
+        <h4>Auténtico y Certificado</h4>
+        <p>Todos los productos son originales y verificados con proveedores confiables.</p>
+      </div>
+
+      <div class="why-item">
+        <div class="icon">⚡</div>
+        <h4>Envío Local Express</h4>
+        <p>Entrega rápida en zonas cercanas. Seguimiento por WhatsApp.</p>
+      </div>
+
+      <div class="why-item">
+        <div class="icon">💸</div>
+        <h4>Precios Competitivos</h4>
+        <p>Ofertas semanales y combos exclusivos.</p>
+      </div>
+
+      <div class="why-item">
+        <div class="icon">🛎️</div>
+        <h4>Soporte Real</h4>
+        <p>Atención rápida y personalizada para ayudarte a decidir.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="/assets/js/app.js" defer></script>
+  <script src="/assets/js/catalogo.js" defer></script>
+
+
+  </body>
+  </html>
